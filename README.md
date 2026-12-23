@@ -147,7 +147,7 @@ The probability represents the confidence associated with the predicted label.
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Ridwanul-hoque/sentiment-analysis
 ```
 
 ### 2. Open the Project in VS Code
