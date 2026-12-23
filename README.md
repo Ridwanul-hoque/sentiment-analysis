@@ -210,11 +210,11 @@ The API returned HTTP 200 responses for successful prediction requests.
 - The API validates incoming review text using Pydantic.
 - Invalid or empty review content is handled with an appropriate HTTP error response.
 
-## Running Without Retraining
 
-The API uses the previously trained model and saved artifacts. Model training is not required when starting the FastAPI application.
-
-Make sure all three files are present inside the `artifacts/` directory before running the server.
+## Swagger Screenshot
+<img width="705" height="284" alt="Screenshot 2026-12-23 at 7 46 49 PM" src="https://github.com/user-attachments/assets/ec359ddb-e6a4-49e2-8b59-812c693b5af6" />
+<img width="974" height="940" alt="Screenshot 2026-12-23 at 7 49 06 PM" src="https://github.com/user-attachments/assets/47c46c0f-23ff-4caf-aff6-57dc04cc9f0d" />
+<img width="957" height="945" alt="Screenshot 2026-12-23 at 7 49 29 PM" src="https://github.com/user-attachments/assets/0a27f71f-527e-43a0-9023-39f0bed625ca" />
 
 ---
 
